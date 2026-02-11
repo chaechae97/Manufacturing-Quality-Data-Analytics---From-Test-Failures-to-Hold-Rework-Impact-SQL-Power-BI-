@@ -1,0 +1,1 @@
+# Manufacturing-Quality-Data-Analytics---From-Test-Failures-to-Hold-Rework-Impact-SQL-Power-BI-
